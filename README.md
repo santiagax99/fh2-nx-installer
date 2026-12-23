@@ -3,6 +3,8 @@
 This is the installer page for the Nintendo Switch port of Forza Horizon 2 (Xbox 360). It is not the port. The port is
 at https://github.com/santiagax99/fh2-recompiled-nx.
 
+**Open it here: https://santiagax99.github.io/fh2-nx-installer/**
+
 You give the page your own copy of the game. The page builds `fh2-game-files.zip`, which you extract into
 `sdmc:/switch/`. All the work runs in your browser. The page uploads nothing, and it hosts nothing of the game.
 
@@ -59,6 +61,8 @@ node test/node_test.mjs                            # the tests
 node test/package_node.mjs <game .iso or folder> out/fh2-game-files.zip
 node test/list_iso.mjs <game .iso>                 # the top folders of a disc image
 ```
+
+GitHub Pages serves the page from the `main` branch.
 
 ## License
 
