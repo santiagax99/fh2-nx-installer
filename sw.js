@@ -2,7 +2,7 @@
 // memory stays bounded at any size), and keeps the page for use without a connection.
 // Based on nfsmw-nx-installer's sw.js (GPL-3.0).
 
-const PAGE_CACHE = 'fh1-nx-page-v5';  // v5: + optional LSFG frame generation setup (Lossless.dll -> shader cache, fh1nx.toml)
+const PAGE_CACHE = 'fh2-nx-page-v1';
 const NETWORK_WAIT = 4000;
 
 const jobs = new Map();

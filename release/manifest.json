@@ -1,17 +1,15 @@
 {
+  "title_id": "4D530AA4",
   "builds": [
     {
-      "edition": "USA (MS-2505)",
-      "xex_sha256": "db40df605ade49a612b35a7a24c38f6004bcb17a88ed6b48288de16df9e3987c",
-      "media_ids": ["2DC7007B"]
+      "edition": "version 0.0.0.6 (media ID 15E4FA3D)",
+      "xex_sha256": "dbbe28a8023b1a39dd9adbbc3cf38ec0d5dc26d85aeef056a6005ad17bbbd684",
+      "media_ids": ["15E4FA3D"]
     },
     {
-      "edition": "Europe/Asia (MS-2505, includes Russian, Polish, Chinese, Japanese and Korean voice acting)",
-      "media_ids": ["2B7A1346"]
-    },
-    {
-      "edition": "Europe (MS-2505)",
-      "media_ids": ["4000D145"]
+      "edition": "USA disc, version 0.0.0.12 (media ID 7C7779D1)",
+      "media_ids": ["7C7779D1"],
+      "note": "This edition should work, but it was not tested on a Switch."
     }
   ]
 }
