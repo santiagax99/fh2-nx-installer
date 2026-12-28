@@ -984,7 +984,7 @@
         <ol class="steps-list">
           <li>
             <span class="idx">1</span>
-            <div>Get the program from the port's releases page and extract its zip into <code>sdmc:/switch/</code>.</div>
+            <div>Get the program from the port's <a href="https://github.com/santiagax99/fh2-recompiled-nx/releases" target="_blank" rel="noopener">releases page</a> and extract its zip into <code>sdmc:/switch/</code>.</div>
           </li>
           <li>
             <span class="idx">2</span>
@@ -992,11 +992,11 @@
           </li>
           <li>
             <span class="idx">3</span>
-            <div>Add the shader library <code>fh2_shaders.nfsp</code>. It is made from your own game files, so no download contains it. The port's documentation says how to make it.</div>
+            <div>Set the language of the game in <code>fh2/fh2.toml</code> (<code>user_language</code>). The default is English.</div>
           </li>
           <li>
             <span class="idx">4</span>
-            <div>Start with <strong>title takeover</strong>: hold <code>R</code> while you start any installed game, then choose the program in the homebrew menu.</div>
+            <div>Start with <strong>title takeover</strong>: hold <code>R</code> while you start any installed game, then choose the program in the homebrew menu. The first start collects the shaders from your game files. This takes some seconds.</div>
           </li>
         </ol>
 
@@ -1007,7 +1007,7 @@
           </div>
           <div class="callout">
             <p class="callout-title">Sound banks as PCM (optional)</p>
-            <p>The port can use sound banks that are converted from XMA to PCM (<code>overrides/</code>). They save CPU time on the console. This page does not convert them. The port's documentation says how to make them.</p>
+            <p>You do not need them: the console decodes the original sound of the game. The port can also use converted sound banks (<code>overrides/</code>). This page does not make them.</p>
           </div>
         </div>
       </div>
@@ -1023,15 +1023,16 @@
           <ul>
             <li><span class="t-file">fh2.nro</span><span class="t-note">the program</span></li>
             <li><span class="t-file">fh2.toml</span><span class="t-note">the settings</span></li>
+            <li><span class="t-file">deko3d_glsl.bin</span><span class="t-note">the translated shaders</span></li>
+            <li><span class="t-file">shadercache_dksh.bin</span><span class="t-note">the compiled shaders</span></li>
           </ul>
           <p class="t-group">From this page</p>
           <ul>
             <li><span class="t-gen">game_root/</span><span class="t-note">your game files (about 7.3 GB)</span></li>
           </ul>
-          <p class="t-group">Made from your game files with the port's tools</p>
+          <p class="t-group">Optional, made with the port's tools</p>
           <ul>
-            <li><span class="t-file">fh2_shaders.nfsp</span><span class="t-note">the shader library</span></li>
-            <li><span class="t-file">overrides/</span><span class="t-note">sound banks as PCM (optional)</span></li>
+            <li><span class="t-file">overrides/</span><span class="t-note">sound banks as PCM</span></li>
           </ul>
         </div>
       </div>

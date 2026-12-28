@@ -8,8 +8,8 @@ at https://github.com/santiagax99/fh2-recompiled-nx.
 You give the page your own copy of the game. The page builds `fh2-game-files.zip`, which you extract into
 `sdmc:/switch/`. All the work runs in your browser. The page uploads nothing, and it hosts nothing of the game.
 
-The zip holds only your game files. The program comes from the releases page of the port. You make the shader library
-and the optional PCM sound banks from your game files with the tools of the port. Its documentation says how.
+The zip holds only your game files. The program comes from the
+[releases page](https://github.com/santiagax99/fh2-recompiled-nx/releases) of the port. You need nothing else.
 
 ## What it does
 
@@ -39,8 +39,8 @@ fh2/
 ## What it does not do
 
 - It does not convert the sound banks from XMA to PCM. That conversion needs an XMA decoder, and the page ships no
-  decoder. Use the preparation tool of the port.
-- It does not make the shader library. That step needs a Linux PC and the tools of the port.
+  decoder. The PCM banks are optional. The preparation tool of the port makes them.
+- It does not make the shader library. The program makes it from your game files at the first start.
 - It does not check the SHA-1 hash tables of a Games on Demand container. It checks only `default.xex`.
 
 ## Layout
